@@ -3,7 +3,7 @@ Welcome to the Snapclone wiki!
 When commiting code please use the following standards.
 
 ### Javascript
-- Indent with 4 spaces.
+- Indent with tab.
 - Single quotes.
 - Camel Case for functions and variable names.
 
