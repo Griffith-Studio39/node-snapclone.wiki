@@ -4,12 +4,7 @@ When commiting code please use the following standards.
 
 ### Javascript
 - Indent with 4 spaces.
-- Single quotes in JS.
-- One var per function.
-- Commas at the end.
-- Max line length 120.
-- Don't litter with new lines
-- Document as you go.
+- Single quotes.
 - Camel Case for functions and variable names.
 
 #### Commenting Functions
@@ -27,6 +22,11 @@ function funcName(param, callback) {
 }
 ```
 
+#### HTML & CSS
+
+- 4 spaces for HTML & CSS indentation. Never tabs.
+- Double quotes only, never single quotes.
+- CSS end all lines with a semi-colon.
 ### Commits
 
 Commit to the dev branch and we will move it to the master.
