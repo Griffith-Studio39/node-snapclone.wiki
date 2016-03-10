@@ -27,6 +27,7 @@ function funcName(param, callback) {
 - 4 spaces for HTML & CSS indentation. Never tabs.
 - Double quotes only, never single quotes.
 - CSS end all lines with a semi-colon.
+
 ### Commits
 
 Commit to the dev branch and we will move it to the master.
